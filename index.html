@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Landing Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* Header */
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+        }
+
+        header ul li {
+            margin-left: 20px;
+        }
+
+        header ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: white;
+            padding: 80px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hero-text {
+            width: 50%;
+        }
+
+        .hero-text h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .hero-text button {
+            padding: 12px 25px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .hero img {
+            width: 40%;
+            border-radius: 10px;
+        }
+
+        /* Features */
+        .features {
+            padding: 60px 50px;
+            text-align: center;
+        }
+
+        .features h2 {
+            margin-bottom: 40px;
+        }
+
+        .boxes {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .box {
+            background-color: white;
+            padding: 30px;
+            width: 30%;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>MyLanding</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Simple Landing Page</h1>
+        <p>
+            This landing page is built using basic HTML and CSS.
+            It helps beginners understand layout, alignment, and design.
+        </p>
+        <button>Get Started</button>
+    </div>
+
+    <img src="https://via.placeholder.com/450x300" alt="Image">
+</section>
+
+<section class="features">
+    <h2>Features</h2>
+    <div class="boxes">
+        <div class="box">
+            <h3>HTML</h3>
+            <p>Learn page structure and content layout.</p>
+        </div>
+
+        <div class="box">
+            <h3>CSS</h3>
+            <p>Style elements using colors, spacing, and flexbox.</p>
+        </div>
+
+        <div class="box">
+            <h3>Design</h3>
+            <p>Create clean and user-friendly interfaces.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MyLanding Page</p>
+</footer>
+
+</body>
+</html>
